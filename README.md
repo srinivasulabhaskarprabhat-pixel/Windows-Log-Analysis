@@ -1,5 +1,5 @@
 <p align="center">
-<img src="YOUR_BANNER_IMAGE_LINK" width="1000">
+<img src="https://github.com/srinivasulabhaskarprabhat-pixel/Windows-Log-Analysis/blob/main/windows%20poster.png" width="1000">
 </p>
 
 <h1 align="center">🛡️ Windows Log Analysis with Splunk</h1>
